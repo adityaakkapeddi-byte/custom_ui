@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen chrome & hero header -->
+    <color name="screen_background">#FF0F1219</color>
+    <color name="hero_gradient_start">#FF1E1B4B</color>
+    <color name="hero_gradient_end">#FF4338CA</color>
+    <color name="hero_glow_circle">#14FFFFFF</color>
+    <color name="hero_glow_circle_soft">#0CA5B4FC</color>
+    <color name="hero_chip_fill">#24FFFFFF</color>
+    <color name="hero_chip_stroke">#40C7D2FE</color>
+    <color name="hero_title_text">#FFFFFFFF</color>
+    <color name="hero_subtitle_text">#D9E0E7FF</color>
+
+    <!-- Cards & typography -->
+    <color name="card_surface">#FF181C26</color>
+    <color name="card_stroke">#FF2A3042</color>
+    <color name="badge_background">#FF252A44</color>
+    <color name="badge_text">#FFA5B4FC</color>
+    <color name="section_heading_color">#FFF1F5F9</color>
+    <color name="section_subtitle_color">#FF94A3B8</color>
+    <color name="footer_text_color">#FF64748B</color>
+
+    <!-- StylizedButton tokens -->
+    <color name="indigo_primary">#FF6366F1</color>
+    <color name="indigo_dark">#FF4F46E5</color>
+    <color name="button_gradient_end">#FF7C3AED</color>
+    <color name="button_filled_green">#FF16A34A</color>
+    <color name="pink_accent">#FFFB7185</color>
+    <color name="ripple_on_filled">#33FFFFFF</color>
+    <color name="ripple_on_outline">#2EFB7185</color>
+
+    <!-- ValidatedInputField tokens -->
+    <color name="input_label_text">#FFCBD5E1</color>
+    <color name="input_fill">#FF12151E</color>
+    <color name="input_border_default">#FF333A4D</color>
+    <color name="input_border_focused">#FF818CF8</color>
+    <color name="input_border_valid">#FF34D399</color>
+    <color name="input_border_error">#FFF87171</color>
+    <color name="input_text">#FFF8FAFC</color>
+    <color name="input_hint">#FF64748B</color>
+    <color name="input_helper">#FF94A3B8</color>
+    <color name="input_icon_tint">#FF94A3B8</color>
+</resources>

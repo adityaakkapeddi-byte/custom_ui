@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base indigo-to-violet diagonal gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:endColor="@color/hero_gradient_end"
+                android:startColor="@color/hero_gradient_start"
+                android:type="linear" />
+            <corners
+                android:bottomLeftRadius="28dp"
+                android:bottomRightRadius="28dp" />
+        </shape>
+    </item>
+    <!-- Subtle translucent accent glow (top-right) -->
+    <item
+        android:gravity="top|end"
+        android:right="-48dp"
+        android:top="-40dp">
+        <shape android:shape="oval">
+            <size
+                android:width="180dp"
+                android:height="180dp" />
+            <solid android:color="@color/hero_glow_circle" />
+        </shape>
+    </item>
+    <!-- Subtle translucent accent glow (bottom-left) -->
+    <item
+        android:bottom="-56dp"
+        android:gravity="bottom|start"
+        android:left="-36dp">
+        <shape android:shape="oval">
+            <size
+                android:width="140dp"
+                android:height="140dp" />
+            <solid android:color="@color/hero_glow_circle_soft" />
+        </shape>
+    </item>
+</layer-list>

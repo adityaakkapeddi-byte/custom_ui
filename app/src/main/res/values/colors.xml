@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Screen chrome & hero header -->
+    <color name="screen_background">#FFF3F5FA</color>
+    <color name="hero_gradient_start">#FF2E3192</color>
+    <color name="hero_gradient_end">#FF6366F1</color>
+    <color name="hero_glow_circle">#16FFFFFF</color>
+    <color name="hero_glow_circle_soft">#0DFFFFFF</color>
+    <color name="hero_chip_fill">#24FFFFFF</color>
+    <color name="hero_chip_stroke">#40FFFFFF</color>
+    <color name="hero_title_text">#FFFFFFFF</color>
+    <color name="hero_subtitle_text">#DCE0E7FF</color>
+
+    <!-- Cards & typography -->
+    <color name="card_surface">#FFFFFFFF</color>
+    <color name="card_stroke">#FFE2E8F0</color>
+    <color name="badge_background">#FFEEF2FF</color>
+    <color name="badge_text">#FF4338CA</color>
+    <color name="section_heading_color">#FF1E293B</color>
+    <color name="section_subtitle_color">#FF64748B</color>
+    <color name="footer_text_color">#FF94A3B8</color>
+
+    <!-- StylizedButton tokens -->
+    <color name="indigo_primary">#FF4338CA</color>
+    <color name="indigo_dark">#FF3730A3</color>
+    <color name="button_gradient_end">#FF6366F1</color>
+    <color name="button_filled_green">#FF16A34A</color>
+    <color name="pink_accent">#FFE11D74</color>
+    <color name="ripple_on_filled">#33FFFFFF</color>
+    <color name="ripple_on_outline">#20E11D74</color>
+
+    <!-- ValidatedInputField tokens -->
+    <color name="input_label_text">#FF334155</color>
+    <color name="input_fill">#FFF8FAFC</color>
+    <color name="input_border_default">#FFCBD5E1</color>
+    <color name="input_border_focused">#FF4F46E5</color>
+    <color name="input_border_valid">#FF16A34A</color>
+    <color name="input_border_error">#FFDC2626</color>
+    <color name="input_text">#FF0F172A</color>
+    <color name="input_hint">#FF94A3B8</color>
+    <color name="input_helper">#FF64748B</color>
+    <color name="input_icon_tint">#FF64748B</color>
+</resources>

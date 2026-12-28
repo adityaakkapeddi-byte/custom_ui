@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_background"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <!-- Gradient hero header flowing seamlessly under the status bar -->
+    <LinearLayout
+        android:id="@+id/heroHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_hero_header"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="16dp">
+
+        <TextView
+            android:id="@+id/tvHeroBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_hero_chip"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.08"
+            android:paddingStart="12dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="4dp"
+            android:text="@string/hero_badge"
+            android:textColor="@color/hero_title_text"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/screen_title"
+            android:textColor="@color/hero_title_text"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/screen_subtitle"
+            android:textColor="@color/hero_subtitle_text"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/formScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/formContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/screen_horizontal_padding"
+            android:paddingTop="14dp"
+            android:paddingEnd="@dimen/screen_horizontal_padding"
+            android:paddingBottom="14dp">
+
+            <!-- Card 1: Stylized Buttons -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardButtons"
+                style="@style/Widget.Second.SectionCard"
+                android:layout_marginBottom="@dimen/card_spacing">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/card_padding">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:background="@drawable/bg_badge_pill"
+                            android:fontFamily="sans-serif-medium"
+                            android:gravity="center"
+                            android:text="@string/badge_buttons"
+                            android:textColor="@color/badge_text"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvButtonsHeading"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-medium"
+                                android:text="@string/section_stylized_buttons"
+                                android:textColor="@color/section_heading_color"
+                                android:textSize="15.5sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="1dp"
+                                android:text="@string/section_stylized_buttons_subtitle"
+                                android:textColor="@color/section_subtitle_color"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <modle_1.example.second.components.StylizedButton
+                        android:id="@+id/btnFilled"
+                        style="@style/Widget.Second.StylizedButton.Filled"
+                        android:layout_marginBottom="@dimen/item_spacing"
+                        android:text="@string/btn_filled_label" />
+
+                    <modle_1.example.second.components.StylizedButton
+                        android:id="@+id/btnOutline"
+                        style="@style/Widget.Second.StylizedButton.Outline"
+                        android:text="@string/btn_outline_label" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Card 2: Validated Input Fields -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardInputs"
+                style="@style/Widget.Second.SectionCard">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/card_padding">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:background="@drawable/bg_badge_pill"
+                            android:fontFamily="sans-serif-medium"
+                            android:gravity="center"
+                            android:text="@string/badge_inputs"
+                            android:textColor="@color/badge_text"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvInputsHeading"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-medium"
+                                android:text="@string/section_validated_inputs"
+                                android:textColor="@color/section_heading_color"
+                                android:textSize="15.5sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="1dp"
+                                android:text="@string/section_validated_inputs_subtitle"
+                                android:textColor="@color/section_subtitle_color"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <modle_1.example.second.components.ValidatedInputField
+                        android:id="@+id/inputEmail"
+                        style="@style/Widget.Second.ValidatedInputField"
+                        android:layout_marginBottom="@dimen/item_spacing"
+                        app:vifHint="@string/hint_email"
+                        app:vifLabel="@string/label_email"
+                        app:vifStartIcon="@drawable/ic_email"
+                        app:vifValidationType="email" />
+
+                    <modle_1.example.second.components.ValidatedInputField
+                        android:id="@+id/inputPhone"
+                        style="@style/Widget.Second.ValidatedInputField"
+                        android:layout_marginBottom="@dimen/item_spacing"
+                        app:vifHint="@string/hint_phone"
+                        app:vifLabel="@string/label_phone"
+                        app:vifStartIcon="@drawable/ic_phone"
+                        app:vifValidationType="phone" />
+
+                    <modle_1.example.second.components.ValidatedInputField
+                        android:id="@+id/inputPassword"
+                        style="@style/Widget.Second.ValidatedInputField"
+                        android:layout_marginBottom="14dp"
+                        app:vifHelperText="@string/helper_password"
+                        app:vifHint="@string/hint_password"
+                        app:vifLabel="@string/label_password"
+                        app:vifMinLength="8"
+                        app:vifShowPasswordToggle="true"
+                        app:vifStartIcon="@drawable/ic_lock"
+                        app:vifValidationType="password" />
+
+                    <modle_1.example.second.components.StylizedButton
+                        android:id="@+id/btnSubmit"
+                        style="@style/Widget.Second.StylizedButton.Gradient"
+                        android:text="@string/btn_submit_label" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:id="@+id/tvFooter"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="@string/footer_caption"
+                android:textColor="@color/footer_text_color"
+                android:textSize="11.5sp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

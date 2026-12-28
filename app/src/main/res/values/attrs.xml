@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom attributes for StylizedButton -->
+    <declare-styleable name="StylizedButton">
+        <attr name="sbVariant" format="enum">
+            <enum name="filled" value="0" />
+            <enum name="outline" value="1" />
+        </attr>
+        <attr name="sbFillColor" format="color" />
+        <attr name="sbGradientEndColor" format="color" />
+        <attr name="sbStrokeColor" format="color" />
+        <attr name="sbStrokeWidth" format="dimension" />
+        <attr name="sbCornerRadius" format="dimension" />
+        <attr name="sbTextColor" format="color" />
+        <attr name="sbRippleColor" format="color" />
+    </declare-styleable>
+
+    <!-- Custom attributes for ValidatedInputField -->
+    <declare-styleable name="ValidatedInputField">
+        <attr name="vifLabel" format="string" />
+        <attr name="vifHint" format="string" />
+        <attr name="vifText" format="string" />
+        <attr name="vifStartIcon" format="reference" />
+        <attr name="vifShowValidIcon" format="boolean" />
+        <attr name="vifValidationType" format="enum">
+            <enum name="none" value="0" />
+            <enum name="email" value="1" />
+            <enum name="phone" value="2" />
+            <enum name="password" value="3" />
+            <enum name="required" value="4" />
+        </attr>
+        <attr name="vifBorderColor" format="color" />
+        <attr name="vifFocusedBorderColor" format="color" />
+        <attr name="vifErrorColor" format="color" />
+        <attr name="vifValidColor" format="color" />
+        <attr name="vifFillColor" format="color" />
+        <attr name="vifCornerRadius" format="dimension" />
+        <attr name="vifBorderWidth" format="dimension" />
+        <attr name="vifHelperText" format="string" />
+        <attr name="vifErrorMessage" format="string" />
+        <attr name="vifMinLength" format="integer" />
+        <attr name="vifValidateOnChange" format="boolean" />
+        <attr name="vifShowPasswordToggle" format="boolean" />
+    </declare-styleable>
+</resources>

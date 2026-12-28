@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">second</string>
+
+    <!-- Hero header -->
+    <string name="hero_badge">HANDS ON 1</string>
+    <string name="screen_title">Custom UI Component Library</string>
+    <string name="screen_subtitle">Reusable Kotlin &amp; XML custom views</string>
+
+    <!-- Section headings -->
+    <string name="badge_buttons">01</string>
+    <string name="section_stylized_buttons">Stylized Buttons</string>
+    <string name="section_stylized_buttons_subtitle">Tap Filled Button to smoothly turn it green</string>
+    <string name="badge_inputs">02</string>
+    <string name="section_validated_inputs">Validated Input Fields</string>
+    <string name="section_validated_inputs_subtitle">Real-time validation with state feedback</string>
+
+    <!-- Button labels -->
+    <string name="btn_filled_label">Filled Button</string>
+    <string name="btn_filled_active_label">Filled Button  •  Green</string>
+    <string name="btn_outline_label">Outline Button</string>
+    <string name="btn_submit_label">Submit Form</string>
+
+    <!-- Input field labels & hints -->
+    <string name="label_email">Email Address</string>
+    <string name="hint_email">Enter email address</string>
+    <string name="label_phone">Phone Number</string>
+    <string name="hint_phone">Enter phone number</string>
+    <string name="label_password">Password</string>
+    <string name="hint_password">Enter password</string>
+    <string name="helper_password">At least 8 characters with a letter and a number</string>
+
+    <!-- Footer -->
+    <string name="footer_caption">Built with custom Kotlin Views &amp; XML attributes</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_show_password">Show password</string>
+    <string name="cd_hide_password">Hide password</string>
+    <string name="cd_valid_input">Valid input</string>
+
+    <!-- Default validation messages -->
+    <string name="error_field_required">This field is required</string>
+    <string name="error_invalid_email">Enter a valid email address</string>
+    <string name="error_invalid_phone">Enter a valid phone number (10–15 digits)</string>
+    <string name="error_invalid_password">Password must be at least %1$d characters with a letter and a number</string>
+    <string name="error_min_length">Must be at least %1$d characters</string>
+
+    <!-- Feedback messages -->
+    <string name="msg_filled_green">Filled Button changed to green</string>
+    <string name="msg_filled_reset">Filled Button reset to indigo</string>
+    <string name="msg_outline_clicked">Outline Button clicked</string>
+    <string name="msg_form_invalid">Please fix the highlighted fields before submitting</string>
+    <string name="msg_form_cleared">Form cleared</string>
+    <string name="dialog_submitted_title">Form Submitted</string>
+    <string name="dialog_submitted_message">Email: %1$s\nPhone: %2$s\nPassword: %3$s (%4$d characters)</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_clear_form">Clear Form</string>
+</resources>
